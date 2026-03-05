@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Your Name</h1>
+<p>Beginner Web Developer</p>
+
+<h2>About Me</h2>
+<p>I build simple web applications using HTML, CSS and JavaScript.</p>
+
+<h2>Projects</h2>
+
+<ul>
+  <li>Todo List App</li>
+  <li>Calculator</li>
+  <li>Weather App</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Email: your@email.com</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
